@@ -3,6 +3,7 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import type {
   ChannelBridge,
   LapTraceSampleSnapshot,
+  LapTraceSource,
   Session,
 } from '@irdashies/types';
 import { useLapTraceRecorder } from './useLapTraceRecorder';
@@ -246,6 +247,25 @@ describe('useLapTraceRecorder', () => {
     expect(subscribe.mock.calls.map(([channel]) => channel)).not.toContain(
       'lap-trace.session-best'
     );
+  });
+
+  it('switches the reference source where no lap-trace bridge is available', async () => {
+    delete window.lapTraceBridge;
+    const { rerender } = renderHook(
+      ({ source }) => useLapTraceRecorder(source),
+      { initialProps: { source: 'best' as LapTraceSource } }
+    );
+    act(() => setSession());
+    await settle();
+    expect(useLapTraceStore.getState().referenceSource).toBe('best');
+
+    rerender({ source: 'optimal' });
+    await settle();
+    expect(useLapTraceStore.getState().referenceSource).toBe('optimal');
+
+    rerender({ source: 'best' });
+    await settle();
+    expect(useLapTraceStore.getState().referenceSource).toBe('best');
   });
 
   it('initializes with the track length parsed to metres', () => {
