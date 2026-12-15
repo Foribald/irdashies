@@ -308,11 +308,12 @@ export const useLapTraceRecorder = (
 
   // Reload the reference when the user switches source in settings.
   useEffect(() => {
-    const bridge = recorderBridge(persistRef.current);
-    if (!bridge) return;
     void useLapTraceStore
       .getState()
-      .setReferenceFromSource(bridge, referenceSource);
+      .setReferenceFromSource(
+        recorderBridge(persistRef.current),
+        referenceSource
+      );
   }, [referenceSource]);
 
   useEffect(() => {
