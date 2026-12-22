@@ -60,6 +60,7 @@ export const TRANSLATED_WIDGETS: readonly WidgetId[] = [
   'garagecover',
 
   // Gantry
+  'gantry',
 ];
 
 /** Accepts a raw string, because dashboards can hold unknown ids. */
