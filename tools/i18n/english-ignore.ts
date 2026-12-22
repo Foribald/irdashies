@@ -33,6 +33,18 @@ export const IGNORE: readonly IgnoreRule[] = [
     text: /^Far Chase$/,
   },
 
+  // Written for the translation files themselves.
+  {
+    reason: 'Keys of the translation files',
+    usage: /^(call:t|shown:label)$/,
+    text: /^(common:)?[a-z][\w-]*(\.[\w{}-]+)+$/,
+  },
+  {
+    reason: 'Country codes and the pseudo language of development builds',
+    file: /src\/shared\/i18n\/(languages|pseudo)\.ts$/,
+    text: /^([A-Z]{2}|Pseudo .*|one two three .*)$/,
+  },
+
   // Written for developers.
   {
     reason: 'Errors for developers and logs; the interface shows its own text',
@@ -58,6 +70,16 @@ export const IGNORE: readonly IgnoreRule[] = [
     reason: 'Log messages and their parts',
     file: /(lmu\/rest\/tasks|src\/widgetPreview|IndividualWidgetWindow|OverlayContainer|DockPanel|GantryStandingsHost|frontend\/App|iracingSdkBridge)\.tsx?$/,
     text: /^(\[\w+\] |telemetry replay$|(preview|widget|gantry-dock):\{\{type\}\}$|gantry-standings$|tape replay$)/,
+  },
+  {
+    reason: 'Log messages and their parts',
+    file: /src\/app\/storage\/languagePreference\.ts$/,
+    text: /^(Invalid JSON|Unknown read error)$/,
+  },
+  {
+    reason: 'Errors for developers and logs; the interface shows its own text',
+    file: /src\/app\/storage\/keybindings\.ts$/,
+    text: /^Shortcut already bound to /,
   },
   {
     reason: 'Error codes in logs',
