@@ -50,6 +50,14 @@ export const TRANSLATED_WIDGETS: readonly WidgetId[] = [
   'wind',
 
   // Broadcast and streaming
+  'broadcast',
+  'broadcastevents',
+  'broadcastpodium',
+  'broadcastticker',
+  'broadcastweather',
+  'streamchat',
+  'heartrate',
+  'garagecover',
 
   // Gantry
 ];
