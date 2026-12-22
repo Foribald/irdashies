@@ -32,17 +32,6 @@ export const DERIVED: readonly Derived[] = [
     file: 'src/frontend/utils/time.ts',
     texts: ['{{time}}h', '{{time}}min'],
   },
-  {
-    file: 'src/frontend/components/Standings/components/SessionBar/formatTotalTime.ts',
-    texts: [
-      '{{time}} hrs',
-      '{{time}} mins',
-      '{{time}} secs',
-      '{{time}} h',
-      '{{time}} m',
-      '{{time}} s',
-    ],
-  },
 ];
 
 /** Words the simulators send, shown as they are, and recorded data with them. */
