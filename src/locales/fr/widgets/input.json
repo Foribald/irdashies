@@ -62,7 +62,7 @@
   "settings.gearFlash": "Flash du rapport",
   "settings.layoutEditor.empty": "Cette disposition n'affiche aucun élément. Utilisez Rétablir la disposition par défaut pour commencer à la modifier.",
   "settings.page.description": "Configurez l'affichage des courbes d'accélérateur, de frein et d'embrayage.",
-  "settings.page.title": "Courbes des commandes",
+  "settings.page.title": "Trace des commandes",
   "settings.shiftFlash": "Flash de passage de rapport",
   "settings.steer": "Volant",
   "settings.trace": "Courbes",
