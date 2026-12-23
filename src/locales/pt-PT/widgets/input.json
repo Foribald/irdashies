@@ -4,7 +4,7 @@
   "layout.bar": "Barra",
   "layout.gear": "Mudança",
   "layout.steer": "Volante",
-  "layout.trace": "Traço",
+  "layout.trace": "Traçado",
   "manifest.background.opacity.label": "Opacidade do fundo",
   "manifest.bar.includeAbs.label": "Mostrar indicador do ABS",
   "manifest.bar.includeBrake.label": "Mostrar barra do travão",
@@ -62,9 +62,9 @@
   "settings.gearFlash": "Piscar da mudança",
   "settings.layoutEditor.empty": "Esta disposição não mostra nenhum elemento. Use Repor a disposição predefinida para começar a editar.",
   "settings.page.description": "Configure a apresentação dos traços do acelerador, do travão e da embraiagem.",
-  "settings.page.title": "Traços dos comandos",
+  "settings.page.title": "Traçado de comandos",
   "settings.shiftFlash": "Piscar da passagem de caixa",
   "settings.steer": "Volante",
-  "settings.trace": "Traço",
+  "settings.trace": "Traçado",
   "settings.upshiftColor": "Cor da subida de caixa"
 }

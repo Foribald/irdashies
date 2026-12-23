@@ -70,7 +70,7 @@
   "manifest.stylingOptions.flagContour.borderWidth.label": "Espessura do contorno",
   "manifest.stylingOptions.flagContour.enabled.description": "Desenha um contorno colorido à volta do widget quando há uma bandeira ativa na sessão",
   "manifest.stylingOptions.flagContour.enabled.label": "Mostrar contorno da bandeira",
-  "manifest.stylingOptions.statusBadges.description": "Usa contornos discretos em PIT, OUT, DNF e nos outros distintivos de estado",
+  "manifest.stylingOptions.statusBadges.description": "Usa contornos discretos em BOX, OUT, DNF e nos outros distintivos de estado",
   "manifest.stylingOptions.statusBadges.label": "Distintivos de estado mínimos",
   "manifest.titleBar.enabled.label": "Mostrar barra de título",
   "manifest.titleBar.progressBar.enabled.label": "Mostrar barra de progresso",
