@@ -58,7 +58,7 @@
   "settings.seriesLogo.pickImage": "Choisissez un fichier image.",
   "settings.seriesLogo.tooLarge": "Cette image dépasse 300 Ko.",
   "settings.seriesLogo.unsupported": "Choisissez un fichier image pris en charge.",
-  "settings.sharedSettings": "Paramètres de l'habillage TV",
+  "settings.sharedSettings": "Paramètres de diffusion",
   "settings.startingGrid.description": "Affiche la grille de départ sous le classement avant le début de la course. Le podium est un module à part.",
   "settings.startingGrid.title": "Grille de départ",
   "settings.staticPage.description": "Ici, Intervalles affiche toutes les catégories à la fois.",
