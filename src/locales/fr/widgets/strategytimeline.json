@@ -2,7 +2,7 @@
   "header.driver": "Pilote",
   "header.planned": "Prévu",
   "header.projected": "Projeté",
-  "header.status": "Statut",
+  "header.status": "État",
   "manifest.background.opacity.label": "Opacité du fond",
   "manifest.showDoneStints.description": "Garde dans la liste les relais déjà effectués.",
   "manifest.showDoneStints.label": "Afficher les relais terminés",

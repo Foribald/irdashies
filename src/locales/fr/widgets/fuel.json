@@ -1,7 +1,7 @@
 {
   "confidence.lapCountUncertain": "Nombre de tours incertain",
   "confidence.low": "Fiabilité faible",
-  "confidence.notEnoughData": "Pas assez de données",
+  "confidence.notEnoughData": "Données insuffisantes",
   "confidence.worstCase": "Carburant prévu pour <1>{{laps}}</1> tours (pire cas)",
   "consumptionGraph.average.short": "Moy.",
   "consumptionGraph.averageLine.short": "moy.",

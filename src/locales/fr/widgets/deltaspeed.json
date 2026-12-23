@@ -10,7 +10,7 @@
   "manifest.scaleMph.description": "La même limite pour l'affichage en mph, réglée à part pour que les deux restent des nombres entiers.",
   "manifest.scaleMph.label": "Couleur maximale à (mph)",
   "manifest.showNumber.description": "Affiche le delta en chiffres dans le cadre.",
-  "manifest.showNumber.label": "Afficher le chiffre",
+  "manifest.showNumber.label": "Afficher le nombre",
   "manifest.showOnlyWhenOnTrack.description": "Si activé, le widget ne s'affiche que lorsque vous pilotez.",
   "manifest.showOnlyWhenOnTrack.label": "Afficher uniquement en piste",
   "manifest.updateThresholdKph.description": "Le chiffre ne bouge pas tant que le delta n'a pas varié d'au moins cette valeur. Une valeur plus élevée évite que le dernier chiffre scintille.",

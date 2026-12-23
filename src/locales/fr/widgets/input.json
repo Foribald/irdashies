@@ -4,7 +4,7 @@
   "layout.bar": "Barres",
   "layout.gear": "Rapport",
   "layout.steer": "Volant",
-  "layout.trace": "Courbes",
+  "layout.trace": "Tracé",
   "manifest.background.opacity.label": "Opacité du fond",
   "manifest.bar.includeAbs.label": "Afficher l'indicateur ABS",
   "manifest.bar.includeBrake.label": "Afficher la barre de frein",
@@ -65,6 +65,6 @@
   "settings.page.title": "Trace des commandes",
   "settings.shiftFlash": "Flash de passage de rapport",
   "settings.steer": "Volant",
-  "settings.trace": "Courbes",
+  "settings.trace": "Tracé",
   "settings.upshiftColor": "Couleur de montée de rapport"
 }
