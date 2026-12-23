@@ -1,7 +1,7 @@
 {
   "manifest.driverCircleSize.description": "Tamaño del círculo de los demás pilotos (igual a la escala del mapa del circuito curvo)",
   "manifest.driverCircleSize.label": "Tamaño del círculo de los pilotos",
-  "manifest.invertLeaderColor.description": "Usa un color alternativo para el coche líder en lugar del color de su clase",
+  "manifest.invertLeaderColor.description": "Usa un color alternativo para el coche líder en lugar del color de su categoría",
   "manifest.invertLeaderColor.label": "Usar color invertido para el líder",
   "manifest.invertTrackColors.description": "Intercambia el blanco y el negro de la pista",
   "manifest.invertTrackColors.label": "Invertir los colores de la pista",
@@ -29,7 +29,7 @@
   "manifest.turnLabels.labelType.options.both.label": "Ambos",
   "manifest.turnLabels.labelType.options.names.label": "Nombres",
   "manifest.turnLabels.labelType.options.numbers.label": "Números",
-  "manifest.useHighlightColor.description": "Usa tu color de resalte personalizado para el coche del jugador en lugar del color de su clase",
+  "manifest.useHighlightColor.description": "Usa tu color de resalte personalizado para el coche del jugador en lugar del color de su categoría",
   "manifest.useHighlightColor.label": "Usar el color de resalte para el jugador",
   "settings.displayMode.livePosition": "Posición en directo",
   "settings.displayMode.sessionPosition": "Posición en la sesión",

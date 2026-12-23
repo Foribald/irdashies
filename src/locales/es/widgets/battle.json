@@ -18,8 +18,8 @@
   "manifest.speed.unit.options.auto.label": "Automático",
   "manifest.speed.unit.options.km-x2f-h.label": "KM/H",
   "manifest.speed.unit.options.mph.label": "MPH",
-  "settings.item.gapPrevDelta": "Gap / Anterior / Delta",
+  "settings.item.gapPrevDelta": "Diferencia / Anterior / Delta",
   "settings.item.stint": "Stint",
-  "settings.page.description": "Muestra los coches que tienes justo delante y detrás con información del gap",
+  "settings.page.description": "Muestra los coches que tienes justo delante y detrás con información de la diferencia",
   "settings.page.title": "Batalla"
 }

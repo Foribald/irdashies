@@ -1,7 +1,7 @@
 {
   "confidence.lapCountUncertain": "Número de vueltas incierto",
   "confidence.low": "Confianza baja",
-  "confidence.notEnoughData": "Faltan datos",
+  "confidence.notEnoughData": "Datos insuficientes",
   "confidence.worstCase": "Combustible para <1>{{laps}}</1> vueltas (peor caso)",
   "consumptionGraph.average.short": "Med.",
   "consumptionGraph.averageLine.short": "med.",

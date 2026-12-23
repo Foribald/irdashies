@@ -70,7 +70,7 @@
   "manifest.stylingOptions.flagContour.borderWidth.label": "Ancho del borde",
   "manifest.stylingOptions.flagContour.enabled.description": "Dibuja un borde de color alrededor del widget cuando hay una bandera activa en la sesión",
   "manifest.stylingOptions.flagContour.enabled.label": "Mostrar contorno de bandera",
-  "manifest.stylingOptions.statusBadges.description": "Usa bordes apagados en PIT, OUT, DNF y otras insignias de estado",
+  "manifest.stylingOptions.statusBadges.description": "Usa bordes apagados en BOX, OUT, DNF y otras insignias de estado",
   "manifest.stylingOptions.statusBadges.label": "Insignias de estado mínimas",
   "manifest.titleBar.enabled.label": "Mostrar barra de título",
   "manifest.titleBar.progressBar.enabled.label": "Mostrar barra de progreso",
