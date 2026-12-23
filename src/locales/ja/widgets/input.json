@@ -62,7 +62,7 @@
   "settings.gearFlash": "ギアの点滅",
   "settings.layoutEditor.empty": "このレイアウトには要素がありません。「デフォルトのレイアウトに戻す」を使って編集を始めてください。",
   "settings.page.description": "スロットル、ブレーキ、クラッチの入力トレースの表示を設定します。",
-  "settings.page.title": "入力トレース",
+  "settings.page.title": "インプットトレース",
   "settings.shiftFlash": "シフト時の点滅",
   "settings.steer": "ステアリング",
   "settings.trace": "トレース",

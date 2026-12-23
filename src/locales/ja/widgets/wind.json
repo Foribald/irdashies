@@ -3,7 +3,7 @@
   "manifest.sessionVisibility.loneQualify.label": "単独予選",
   "manifest.sessionVisibility.offlineTesting.label": "オフラインテスト",
   "manifest.sessionVisibility.openQualify.label": "オープン予選",
-  "manifest.sessionVisibility.practice.label": "プラクティス",
+  "manifest.sessionVisibility.practice.label": "練習走行",
   "manifest.sessionVisibility.race.label": "レース",
   "manifest.showOnlyWhenOnTrack.description": "有効にすると、走行中のみ風を表示します",
   "manifest.showOnlyWhenOnTrack.label": "走行中のみ表示",

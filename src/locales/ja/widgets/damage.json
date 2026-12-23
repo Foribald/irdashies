@@ -15,7 +15,7 @@
   "manifest.sessionVisibility.loneQualify.label": "単独予選",
   "manifest.sessionVisibility.offlineTesting.label": "オフラインテスト",
   "manifest.sessionVisibility.openQualify.label": "オープン予選",
-  "manifest.sessionVisibility.practice.label": "プラクティス",
+  "manifest.sessionVisibility.practice.label": "練習走行",
   "manifest.sessionVisibility.race.label": "レース",
   "manifest.showCornerBadges.description": "車両の下にLF、RF、LR、RRのバッジを、各ホイールとサスペンションの状態に応じた色で表示します。",
   "manifest.showCornerBadges.label": "四隅のバッジを表示",

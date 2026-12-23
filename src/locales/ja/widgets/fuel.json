@@ -23,7 +23,7 @@
   "consumptionGrid.raceLapOfTotal": "レース L{{lap}} / {{total}}",
   "consumptionGrid.row.average.short": "平均 {{laps}}",
   "consumptionGrid.row.average10.short": "平均 10",
-  "consumptionGrid.row.last.short": "前周",
+  "consumptionGrid.row.last.short": "ラスト",
   "consumptionGrid.row.max.short": "最大",
   "consumptionGrid.row.min.short": "最小",
   "consumptionGrid.row.qualify.short": "予選",
