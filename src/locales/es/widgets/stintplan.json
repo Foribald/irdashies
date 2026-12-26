@@ -1,6 +1,6 @@
 {
-  "availabilityWarning_one": "{{count}} advertencia de disponibilidad",
-  "availabilityWarning_other": "{{count}} advertencias de disponibilidad",
+  "availabilityWarning_one": "{{count}} aviso de disponibilidad",
+  "availabilityWarning_other": "{{count}} avisos de disponibilidad",
   "clash_one": "{{count}} conflicto con la disponibilidad de los pilotos",
   "clash_other": "{{count}} conflictos con la disponibilidad de los pilotos",
   "fuel.actual": "Real",

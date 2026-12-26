@@ -14,7 +14,7 @@
   "manifest.timeFormat.options.seconds-2.label": "42.12",
   "manifest.timeFormat.options.seconds-full.label": "42.123",
   "manifest.timeFormat.options.seconds-mixed.label": "42.1",
-  "manifest.trackIncidentSectors.description": "Si está activado, los sectores con incidentes se registran y se muestran con un icono de advertencia. Si está desactivado, se descartan.",
+  "manifest.trackIncidentSectors.description": "Si está activado, los sectores con incidentes se registran y se muestran con un icono de aviso. Si está desactivado, se descartan.",
   "manifest.trackIncidentSectors.label": "Registrar sectores con incidentes",
   "sector.short": "S{{number}}",
   "settings.colorThresholds": "Umbrales de color",

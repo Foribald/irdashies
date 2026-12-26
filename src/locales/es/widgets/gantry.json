@@ -213,7 +213,7 @@
   "settings.defaultYAxis.title": "Eje Y predeterminado",
   "settings.dockedPanels": "Paneles acoplados",
   "settings.driverName.description": "Cómo se escriben los nombres en la clasificación integrada del Gantry. Solo el apellido mantiene la columna estrecha, que es para lo que está pensado el panel.",
-  "settings.gantry.description": "Ventana de dirección de carrera con clasificación en directo, lista de incidentes y gráfico de gaps por vuelta.",
+  "settings.gantry.description": "Ventana de dirección de carrera con clasificación en directo, lista de incidentes y gráfico de diferencias por vuelta.",
   "settings.gantryWindow.description": "El Gantry funciona en su propia ventana redimensionable, no como un overlay en pantalla. Usa esto para recuperarla si la cerraste.",
   "settings.gantryWindow.description.disabled": "El Gantry funciona en su propia ventana redimensionable, no como un overlay en pantalla. Usa esto para recuperarla si la cerraste. Activa el Gantry arriba para abrir su ventana.",
   "settings.gantryWindow.label": "Mostrar ventana",

@@ -277,7 +277,7 @@
   "manifest.gap.decimalPlaces.options.1.label": "1",
   "manifest.gap.decimalPlaces.options.2.label": "2",
   "manifest.gap.decimalPlaces.options.3.label": "3",
-  "manifest.gap.reference.description": "Los gaps con el jugador son negativos por delante y positivos por detrás, en todas las categorías. Como espectador se usa el coche de la cámara; en práctica y qualy se comparan las mejores vueltas.",
+  "manifest.gap.reference.description": "Las diferencias con el jugador son negativas por delante y positivas por detrás, en todas las categorías. Como espectador se usa el coche de la cámara; en práctica y qualy se comparan las mejores vueltas.",
   "manifest.gap.reference.label": "Referencia de la diferencia",
   "manifest.gap.reference.options.classLeader.label": "Líder de la categoría",
   "manifest.gap.reference.options.player.label": "Jugador",
